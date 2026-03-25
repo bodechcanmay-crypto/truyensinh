@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tuyển Sinh Công An</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #002f6c, #00509e);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* CARD */
+.container {
+    padding: 10px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    background: #007bff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid #ddd;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+🚔 TUYỂN SINH CÔNG AN
+</header>
+
+<div class="banner">
+    <img src="https://picsum.photos/600/300" alt="">
+    <div class="banner-text">Tuyển sinh năm 2026</div>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>📢 Thông báo mới</h3>
+        <p>Thông tin tuyển sinh công an mới nhất cập nhật tại đây.</p>
+        <a href="#" class="btn">Xem chi tiết</a>
+    </div>
+
+    <div class="card">
+        <h3>📝 Đăng ký tư vấn</h3>
+        <input type="text" placeholder="Họ và tên">
+        <input type="text" placeholder="Số điện thoại">
+        <a href="#" class="btn">Gửi đăng ký</a>
+    </div>
+
+    <div class="card">
+        <h3>🎯 Điều kiện xét tuyển</h3>
+        <p>- Tốt nghiệp THPT<br>- Đạt tiêu chuẩn sức khỏe<br>- Lý lịch rõ ràng</p>
+    </div>
+
+    <div class="card">
+        <h3>🖼️ Hình ảnh hoạt động</h3>
+        <img src="https://picsum.photos/500/300" style="width:100%;border-radius:10px;margin-top:10px;">
+    </div>
+
+</div>
+
+<div class="menu">
+    <a href="#">Trang chủ</a>
+    <a href="#">Thông tin</a>
+    <a href="#">Liên hệ</a>
+</div>
+
+</body>
+</html>
